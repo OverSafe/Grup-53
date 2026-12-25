@@ -4,11 +4,9 @@
 #ifndef UTILS_H
 #define UTILS_H
 
-#include <time.h>
-
+void zaman_hazirla(void);               /* program başında bir kez çağrılır */
 double simdi(void);                     /* saniye cinsinden zaman */
 void uyu_ms(int ms);
-struct timespec ms_sonra(int ms);       /* sem_timedwait için bitiş zamanı */
 
 int log_ac(const char *dosya);          /* dosya NULL ise olaylar terminale yazılır */
 void log_kapat(void);

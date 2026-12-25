@@ -1,7 +1,7 @@
 /*
  * main.c - Yapılandırmayı okur, iş parçacıklarını başlatır, süre dolunca durdurur.
  *
- * Kullanım: ./pc_sim yapilandirma.conf [log.txt]
+ * Kullanım: pc_sim yapilandirma.conf [log.txt]
  *   Log dosyası verilmezse bütün olaylar terminale yazılır.
  *   Verilirse olaylar dosyaya, kilitlenmeler ve özet terminale yazılır.
  */
@@ -16,7 +16,7 @@
 
 #include <stdio.h>
 #include <stdlib.h>
-#include <unistd.h>
+#include <windows.h>
 
 /* system.h'de bildirilen genel değişkenler */
 Tampon tamponlar[MAX_TAMPON];
@@ -25,18 +25,24 @@ IsParcacigi ipler[MAX_IP];
 int ip_sayisi = 0;
 int calisma_suresi = 0;
 int guvensiz_mod = 0;
-atomic_int calisiyor = 1;
+volatile LONG calisiyor = 1;
 
-static void ip_baslat(pthread_t *tid, void *(*islev)(void *), void *arg)
+static HANDLE ip_baslat(LPTHREAD_START_ROUTINE islev, LPVOID arg)
 {
-    if (pthread_create(tid, NULL, islev, arg) != 0) {
+    HANDLE h = CreateThread(NULL, 0, islev, arg, 0, NULL);
+    if (h == NULL) {
         fprintf(stderr, "İş parçacığı oluşturulamadı\n");
         exit(1);
     }
+    return h;
 }
 
 int main(int argc, char *argv[])
 {
+    SetConsoleOutputCP(CP_UTF8);    /* Türkçe karakterler doğru görünsün */
+    setvbuf(stdout, NULL, _IOFBF, 4096);    /* satırlar harf harf değil, bütün yazılsın */
+    zaman_hazirla();
+
     if (argc != 2 && argc != 3) {
         fprintf(stderr, "Kullanım: %s yapilandirma.conf [log.txt]\n", argv[0]);
         return 1;
@@ -56,21 +62,24 @@ int main(int argc, char *argv[])
     tablo_hazirla();
     printf("%s: %d tampon, %d iş parçacığı, %d sn%s\n", argv[1], tampon_sayisi, ip_sayisi,
            calisma_suresi, guvensiz_mod ? ", güvensiz mod" : "");
+    fflush(stdout);
 
     /* İş parçacıklarını başlat: girişi olmayan üretici, diğerleri tüketicidir */
-    pthread_t dedektor_tid;
     double bas = simdi();
     for (int i = 0; i < ip_sayisi; i++)
-        ip_baslat(&ipler[i].tid, ipler[i].giris == YOK ? uretici : tuketici, &ipler[i]);
-    ip_baslat(&dedektor_tid, dedektor, NULL);
+        ipler[i].tutamac = ip_baslat(ipler[i].giris == YOK ? uretici : tuketici, &ipler[i]);
+    HANDLE dedektor_tutamac = ip_baslat(dedektor, NULL);
 
-    sleep(calisma_suresi);
+    Sleep(calisma_suresi * 1000);
 
     /* Durdur: bekleyenler en geç 20 ms içinde bayrağı görüp çıkar */
-    calisiyor = 0;
-    for (int i = 0; i < ip_sayisi; i++)
-        pthread_join(ipler[i].tid, NULL);
-    pthread_join(dedektor_tid, NULL);
+    InterlockedExchange(&calisiyor, 0);
+    for (int i = 0; i < ip_sayisi; i++) {
+        WaitForSingleObject(ipler[i].tutamac, INFINITE);
+        CloseHandle(ipler[i].tutamac);
+    }
+    WaitForSingleObject(dedektor_tutamac, INFINITE);
+    CloseHandle(dedektor_tutamac);
 
     int tutarli = ozet_yaz(simdi() - bas);
     for (int t = 0; t < tampon_sayisi; t++)

@@ -12,14 +12,15 @@ Sakarya Üniversitesi, İşletim Sistemleri dersi dönem projesi (2026-2027 Güz
 
 ## Çalıştırma
 
-Linux veya WSL gerekir. Derleyici yoksa: `sudo apt install gcc make`
+Windows ve MinGW gerekir. `C:\MinGW\bin` klasörü PATH'e ekli olmalıdır.
+Proje klasöründe komut istemi veya PowerShell açılıp şunlar yazılır:
 
-```sh
-make                              # derler
-make run                          # örnek yapılandırma (20 sn), olaylar terminale yazılır
-./pc_sim configs/deney3.conf log.txt   # olaylar log.txt'ye, kilitlenmeler ve özet terminale
-make deneyler                     # bütün deneyler (yaklaşık 6 dk), çıktılar cikti/ klasörüne
-make clean
+```
+mingw32-make                               derler
+mingw32-make run                           örnek yapılandırma (20 sn), olaylar ekrana yazılır
+.\pc_sim.exe configs\deney3.conf log.txt   olaylar log.txt'ye, kilitlenmeler ve özet ekrana
+mingw32-make deneyler                      bütün deneyler (yaklaşık 6 dk), çıktılar cikti\ klasörüne
+mingw32-make clean                         derlenen dosyayı siler
 ```
 
 ## Dosyalar

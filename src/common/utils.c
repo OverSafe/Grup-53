@@ -5,33 +5,30 @@
 
 #include <stdarg.h>
 #include <stdio.h>
-#include <unistd.h>
+#include <windows.h>
+#include <mmsystem.h>     /* timeBeginPeriod */
 
 static FILE *log_dosyasi = NULL;    /* NULL ise olaylar terminale yazılır */
 static double baslangic;
 
+/* Windows'ta Sleep normalde yaklaşık 15 ms adımlarla çalışır. Deneylerde 10 ms
+ * beklememiz gerektiği için zamanlayıcının adımını 1 ms'ye indiriyoruz. */
+void zaman_hazirla(void)
+{
+    timeBeginPeriod(1);
+}
+
 double simdi(void)
 {
-    struct timespec t;
-    clock_gettime(CLOCK_MONOTONIC, &t);
-    return t.tv_sec + t.tv_nsec / 1e9;
+    LARGE_INTEGER sayac, frekans;
+    QueryPerformanceCounter(&sayac);
+    QueryPerformanceFrequency(&frekans);
+    return (double)sayac.QuadPart / frekans.QuadPart;
 }
 
 void uyu_ms(int ms)
 {
-    usleep(ms * 1000);
-}
-
-struct timespec ms_sonra(int ms)
-{
-    struct timespec t;
-    clock_gettime(CLOCK_REALTIME, &t);
-    t.tv_nsec += ms * 1000000L;
-    if (t.tv_nsec >= 1000000000L) {
-        t.tv_sec++;
-        t.tv_nsec -= 1000000000L;
-    }
-    return t;
+    Sleep(ms);
 }
 
 int log_ac(const char *dosya)
@@ -49,7 +46,7 @@ void log_kapat(void)
         fclose(log_dosyasi);
 }
 
-/* Satır önce diziye hazırlanır, sonra tek fprintf ile yazılır. Böylece farklı
+/* Satır önce diziye hazırlanır, sonra tek seferde yazılır. Böylece farklı
  * iş parçacıklarının satırları birbirine karışmaz. */
 void log_yaz(const char *bicim, ...)
 {
@@ -58,7 +55,13 @@ void log_yaz(const char *bicim, ...)
     va_start(arg, bicim);
     vsnprintf(satir, sizeof satir, bicim, arg);
     va_end(arg);
-    fprintf(log_dosyasi ? log_dosyasi : stdout, "[%7.3f] %s\n", simdi() - baslangic, satir);
+    double zaman = simdi() - baslangic;
+    if (log_dosyasi) {
+        fprintf(log_dosyasi, "[%7.3f] %s\n", zaman, satir);
+    } else {
+        printf("[%7.3f] %s\n", zaman, satir);
+        fflush(stdout);
+    }
 }
 
 void duyur(const char *bicim, ...)
@@ -70,6 +73,7 @@ void duyur(const char *bicim, ...)
     va_end(arg);
     double zaman = simdi() - baslangic;
     printf("[%7.3f] %s\n", zaman, satir);
+    fflush(stdout);
     if (log_dosyasi)
         fprintf(log_dosyasi, "[%7.3f] %s\n", zaman, satir);
 }

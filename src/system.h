@@ -4,16 +4,15 @@
 #ifndef SYSTEM_H
 #define SYSTEM_H
 
-#include <pthread.h>
-#include <semaphore.h>
-#include <stdatomic.h>
+#include <windows.h>
 
 #define MAX_TAMPON 10
 #define MAX_IP     50      /* en fazla iş parçacığı sayısı */
 #define AD_UZUNLUK 16
 #define YOK        (-1)    /* "tampon yok" veya "iş parçacığı yok" anlamında */
 
-/* Sınırlı tampon (bounded buffer): dairesel dizi ve üç semafor */
+/* Sınırlı tampon (bounded buffer): dairesel dizi ve üç semafor.
+ * HANDLE, Windows'un semafor ve iş parçacığı gibi nesneler için verdiği tutamaçtır. */
 typedef struct {
     char ad[AD_UZUNLUK];
     int boyut;
@@ -22,9 +21,9 @@ typedef struct {
     int out;            /* sıradaki öğenin okunacağı yer */
     int sayac;          /* tampondaki öğe sayısı */
 
-    sem_t mutex;        /* karşılıklı dışlama, başlangıç değeri 1 */
-    sem_t empty;        /* boş yer sayısı, başlangıç değeri boyut */
-    sem_t full;         /* dolu yer sayısı, başlangıç değeri 0 */
+    HANDLE mutex;       /* karşılıklı dışlama, başlangıç değeri 1 */
+    HANDLE empty;       /* boş yer sayısı, başlangıç değeri boyut */
+    HANDLE full;        /* dolu yer sayısı, başlangıç değeri 0 */
 
     long kilit_istek;   /* mutex kaç kez alındı */
     long kilit_dolu;    /* bunların kaçında mutex başkasındaydı (çekişme) */
@@ -37,10 +36,10 @@ typedef struct {
     int giris;          /* okuduğu tampon, üreticide YOK */
     int cikis;          /* yazdığı tampon, düz tüketicide YOK */
     int sure_ms;        /* üretme aralığı veya tüketme süresi */
-    pthread_t tid;
+    HANDLE tutamac;     /* iş parçacığının tutamacı */
 
     /* Ölçümler: bunları yalnızca iş parçacığının kendisi değiştirir,
-     * main ise pthread_join'den sonra okur. */
+     * main ise iş parçacığı bittikten sonra okur. */
     long eklenen;           /* tampona koyduğu öğe sayısı */
     long alinan;            /* tampondan aldığı öğe sayısı */
     long bekleme_sayisi;    /* kaç kez bloke oldu */
@@ -54,6 +53,6 @@ extern IsParcacigi ipler[MAX_IP];
 extern int ip_sayisi;
 extern int calisma_suresi;      /* yapılandırmadaki t değeri (sn) */
 extern int guvensiz_mod;        /* 1 ise aktarıcılar iki kilidi iç içe alır */
-extern atomic_int calisiyor;    /* süre dolunca 0 olur, herkes döngüden çıkar */
+extern volatile LONG calisiyor; /* süre dolunca 0 olur, herkes döngüden çıkar */
 
 #endif
