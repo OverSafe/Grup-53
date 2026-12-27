@@ -1,0 +1,16 @@
+configs/deney1.conf: 1 tampon, 4 iş parçacığı, 60 sn
+
+===== ÖZET (60.1 sn) =====
+P1   eklediği:   5598  aldığı:      0  bekleme:    565 kez, kilit    0.02 sn, tampon    0.00 sn
+P2   eklediği:   5590  aldığı:      0  bekleme:    712 kez, kilit    0.03 sn, tampon    0.00 sn
+C1   eklediği:      0  aldığı:   5594  bekleme:   1139 kez, kilit    0.03 sn, tampon    0.04 sn
+C2   eklediği:      0  aldığı:   5594  bekleme:   1162 kez, kilit    0.02 sn, tampon    0.04 sn
+Tampon A: olması gereken 0, kalan 0 öğe; kilit çekişmesi %10.9
+Üretim            : 186.2 öğe/sn
+Verim             : 186.2 öğe/sn (sistemden çıkan)
+Ortalama bekleme  : 0.01 ms (ekleme/alma başına)
+Toplam bloke süre : 0.2 sn (kilit 0.1, tampon 0.1), 3578 bekleme
+Bloke oranı       : %0.1
+CPU kullanımı     : %2.0
+Kilitlenme        : 0 (dakikada 0.0)
+Öğe sayısı        : tutarlı

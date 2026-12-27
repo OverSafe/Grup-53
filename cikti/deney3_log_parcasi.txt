@@ -1,0 +1,60 @@
+[  0.001] C1, A tamponu boş olduğu için bekliyor
+[  0.001] C2, B tamponu boş olduğu için bekliyor
+[  0.001] C3, A tamponu boş olduğu için bekliyor
+[  0.001] C4, B tamponu boş olduğu için bekliyor
+[  0.001] C5, A tamponu boş olduğu için bekliyor
+[  0.011] P3, B kilidini aldı
+[  0.011] P3, 3000001 öğesini üretti ve B tamponuna ekledi (1/5)
+[  0.011] P3, B kilidini bıraktı
+[  0.011] P4, B kilidini aldı
+[  0.011] P4, 4000001 öğesini üretti ve B tamponuna ekledi (2/5)
+[  0.011] P4, B kilidini bıraktı
+[  0.011] C2, B kilidini aldı
+[  0.011] P2, A kilidini bekliyor
+[  0.011] P1, A kilidini aldı
+[  0.011] P1, 1000001 öğesini üretti ve A tamponuna ekledi (1/5)
+[  0.011] P1, A kilidini bıraktı
+[  0.011] C4, B kilidini bekliyor
+[  0.011] P2, A kilidini aldı
+[  0.011] P2, 2000001 öğesini üretti ve A tamponuna ekledi (2/5)
+[  0.011] P2, A kilidini bıraktı
+[  0.011] C1, A kilidini aldı
+[  0.011] C3, A kilidini bekliyor
+[  0.012] C2, A kilidini bekliyor
+[  0.013] C1, B kilidini bekliyor
+[  0.021] P4, B kilidini bekliyor
+[  0.021] P3, B kilidini bekliyor
+[  0.021] P1, A kilidini bekliyor
+[  0.021] P2, A kilidini bekliyor
+[  0.101] *** KİLİTLENME 1: döngüsel bekleme bulundu ***
+[  0.101]     C1, B kilidini bekliyor; bu kilit C2'de
+[  0.101]     C2, A kilidini bekliyor; bu kilit C1'de
+[  0.101]     A kilidini bekleyen 4 iş parçacığı: P1 P2 C2 C3
+[  0.102]     B kilidini bekleyen 4 iş parçacığı: P3 P4 C1 C4
+[  0.102]     Kurban: C1 (elindeki kilidi bırakacak)
+[  0.115] C1, A kilidini bıraktı
+[  0.115] C1, kurban seçildi ve elindeki kilidi bıraktı
+[  0.115] C5, A kilidini bekliyor
+[  0.115] P1, A kilidini aldı
+[  0.115] P1, 1000002 öğesini üretti ve A tamponuna ekledi (3/5)
+[  0.115] P1, A kilidini bıraktı
+[  0.115] P2, A kilidini aldı
+[  0.115] P2, 2000002 öğesini üretti ve A tamponuna ekledi (4/5)
+[  0.115] P2, A kilidini bıraktı
+[  0.115] C3, A kilidini aldı
+[  0.115] C3, 1000001 öğesini A tamponundan alıp tüketti (3/5)
+[  0.115] C3, A kilidini bıraktı
+[  0.115] C2, A kilidini aldı
+[  0.115] C2, 3000001 öğesini B tamponundan alıp tüketti (1/5)
+[  0.115] C2, 3000002 öğesini üretti ve A tamponuna ekledi (4/5)
+[  0.115] C2, A kilidini bıraktı
+[  0.115] C2, B kilidini bıraktı
+[  0.115] P4, B kilidini aldı
+[  0.115] C5, A kilidini aldı
+[  0.115] P4, 4000002 öğesini üretti ve B tamponuna ekledi (2/5)
+[  0.115] C5, 2000001 öğesini A tamponundan alıp tüketti (3/5)
+[  0.115] P4, B kilidini bıraktı
+[  0.115] C5, A kilidini bıraktı
+[  0.115] P3, B kilidini aldı
+[  0.115] P3, 3000002 öğesini üretti ve B tamponuna ekledi (3/5)
+[  0.115] P3, B kilidini bıraktı

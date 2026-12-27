@@ -1,0 +1,32 @@
+configs/deney2.conf: 1 tampon, 20 iş parçacığı, 60 sn
+
+===== ÖZET (60.1 sn) =====
+P1   eklediği:   5578  aldığı:      0  bekleme:   2776 kez, kilit    0.29 sn, tampon    0.02 sn
+P2   eklediği:   5574  aldığı:      0  bekleme:   2969 kez, kilit    0.33 sn, tampon    0.01 sn
+P3   eklediği:   5573  aldığı:      0  bekleme:   2819 kez, kilit    0.34 sn, tampon    0.01 sn
+P4   eklediği:   5576  aldığı:      0  bekleme:   2750 kez, kilit    0.31 sn, tampon    0.01 sn
+P5   eklediği:   5581  aldığı:      0  bekleme:   2689 kez, kilit    0.29 sn, tampon    0.02 sn
+P6   eklediği:   5578  aldığı:      0  bekleme:   2643 kez, kilit    0.30 sn, tampon    0.02 sn
+P7   eklediği:   5568  aldığı:      0  bekleme:   2838 kez, kilit    0.30 sn, tampon    0.01 sn
+P8   eklediği:   5578  aldığı:      0  bekleme:   2663 kez, kilit    0.30 sn, tampon    0.02 sn
+P9   eklediği:   5583  aldığı:      0  bekleme:   2430 kez, kilit    0.27 sn, tampon    0.01 sn
+P10  eklediği:   5577  aldığı:      0  bekleme:   2639 kez, kilit    0.30 sn, tampon    0.01 sn
+C1   eklediği:      0  aldığı:   5581  bekleme:   2739 kez, kilit    0.29 sn, tampon    0.04 sn
+C2   eklediği:      0  aldığı:   5584  bekleme:   2733 kez, kilit    0.30 sn, tampon    0.05 sn
+C3   eklediği:      0  aldığı:   5575  bekleme:   2932 kez, kilit    0.32 sn, tampon    0.06 sn
+C4   eklediği:      0  aldığı:   5576  bekleme:   2774 kez, kilit    0.31 sn, tampon    0.05 sn
+C5   eklediği:      0  aldığı:   5573  bekleme:   2987 kez, kilit    0.32 sn, tampon    0.05 sn
+C6   eklediği:      0  aldığı:   5575  bekleme:   2845 kez, kilit    0.33 sn, tampon    0.03 sn
+C7   eklediği:      0  aldığı:   5576  bekleme:   2655 kez, kilit    0.30 sn, tampon    0.03 sn
+C8   eklediği:      0  aldığı:   5571  bekleme:   3019 kez, kilit    0.35 sn, tampon    0.03 sn
+C9   eklediği:      0  aldığı:   5572  bekleme:   2989 kez, kilit    0.32 sn, tampon    0.05 sn
+C10  eklediği:      0  aldığı:   5572  bekleme:   3106 kez, kilit    0.34 sn, tampon    0.05 sn
+Tampon A: olması gereken 11, kalan 11 öğe; kilit çekişmesi %47.7
+Üretim            : 928.0 öğe/sn
+Verim             : 927.9 öğe/sn (sistemden çıkan)
+Ortalama bekleme  : 0.06 ms (ekleme/alma başına)
+Toplam bloke süre : 6.8 sn (kilit 6.2, tampon 0.6), 55995 bekleme
+Bloke oranı       : %0.6
+CPU kullanımı     : %6.4
+Kilitlenme        : 0 (dakikada 0.0)
+Öğe sayısı        : tutarlı

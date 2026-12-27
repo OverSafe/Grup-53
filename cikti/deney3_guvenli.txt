@@ -1,0 +1,22 @@
+configs/deney3_guvenli.conf: 2 tampon, 9 iş parçacığı, 60 sn
+
+===== ÖZET (60.1 sn) =====
+P1   eklediği:   4968  aldığı:      0  bekleme:   4673 kez, kilit    0.03 sn, tampon    6.90 sn
+P2   eklediği:   4999  aldığı:      0  bekleme:   4811 kez, kilit    0.03 sn, tampon    6.56 sn
+P3   eklediği:   3417  aldığı:      0  bekleme:   3509 kez, kilit    0.00 sn, tampon   23.47 sn
+P4   eklediği:   3459  aldığı:      0  bekleme:   3557 kez, kilit    0.01 sn, tampon   23.02 sn
+C1   eklediği:   3356  aldığı:   3357  bekleme:   3909 kez, kilit    0.02 sn, tampon   24.04 sn
+C2   eklediği:   4612  aldığı:   4613  bekleme:   4860 kez, kilit    0.03 sn, tampon   10.60 sn
+C3   eklediği:      0  aldığı:   5608  bekleme:    566 kez, kilit    0.03 sn, tampon    0.01 sn
+C4   eklediği:      0  aldığı:   5614  bekleme:     27 kez, kilit    0.00 sn, tampon    0.01 sn
+C5   eklediği:      0  aldığı:   5609  bekleme:    442 kez, kilit    0.03 sn, tampon    0.02 sn
+Tampon A: olması gereken 5, kalan 5 öğe; kilit çekişmesi %12.3
+Tampon B: olması gereken 5, kalan 5 öğe; kilit çekişmesi %3.3
+Üretim            : 280.3 öğe/sn
+Verim             : 280.1 öğe/sn (sistemden çıkan)
+Ortalama bekleme  : 1.91 ms (ekleme/alma başına)
+Toplam bloke süre : 94.8 sn (kilit 0.2, tampon 94.6), 26354 bekleme
+Bloke oranı       : %17.5
+CPU kullanımı     : %3.5
+Kilitlenme        : 0 (dakikada 0.0)
+Öğe sayısı        : tutarlı

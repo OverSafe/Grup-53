@@ -1,0 +1,320 @@
+configs/ornek.conf: 2 tampon, 6 iş parçacığı, 20 sn
+[  0.001] C2, B tamponu boş olduğu için bekliyor
+[  0.001] C1, A tamponu boş olduğu için bekliyor
+[  0.001] C3, B tamponu boş olduğu için bekliyor
+[  0.003] P1, A kilidini aldı
+[  0.003] P3, B kilidini aldı
+[  0.003] P1, 1000001 öğesini üretti ve A tamponuna ekledi (1/22)
+[  0.003] P3, 3000001 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.003] P1, A kilidini bıraktı
+[  0.003] P3, B kilidini bıraktı
+[  0.003] C1, A kilidini aldı
+[  0.003] C2, B kilidini aldı
+[  0.003] C1, 1000001 öğesini A tamponundan alıp tüketti (0/22)
+[  0.003] C2, 3000001 öğesini B tamponundan alıp tüketti (0/12)
+[  0.003] C1, A kilidini bıraktı
+[  0.003] C2, B kilidini bıraktı
+[  0.004] P2, A kilidini aldı
+[  0.004] P2, 2000001 öğesini üretti ve A tamponuna ekledi (1/22)
+[  0.004] P2, A kilidini bıraktı
+[  0.005] P3, B kilidini aldı
+[  0.005] P3, 3000002 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.005] P3, B kilidini bıraktı
+[  0.005] P1, A kilidini aldı
+[  0.005] P1, 1000002 öğesini üretti ve A tamponuna ekledi (2/22)
+[  0.005] P1, A kilidini bıraktı
+[  0.005] C3, B kilidini aldı
+[  0.005] C3, 3000002 öğesini B tamponundan alıp tüketti (0/12)
+[  0.005] C3, B kilidini bıraktı
+[  0.006] C1, A kilidini aldı
+[  0.006] C1, 2000001 öğesini A tamponundan alıp tüketti (1/22)
+[  0.006] C1, A kilidini bıraktı
+[  0.007] C2, B tamponu boş olduğu için bekliyor
+[  0.008] P1, A kilidini aldı
+[  0.008] C3, A kilidini bekliyor
+[  0.008] P1, 1000003 öğesini üretti ve A tamponuna ekledi (2/22)
+[  0.008] P2, A kilidini bekliyor
+[  0.008] P3, B kilidini aldı
+[  0.008] P1, A kilidini bıraktı
+[  0.008] P3, 3000003 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.008] C3, A kilidini aldı
+[  0.008] P3, B kilidini bıraktı
+[  0.008] C3, 3000003 öğesini üretti ve A tamponuna ekledi (3/22)
+[  0.008] C3, A kilidini bıraktı
+[  0.008] C2, B kilidini aldı
+[  0.008] C3, B tamponu boş olduğu için bekliyor
+[  0.008] C2, 3000003 öğesini B tamponundan alıp tüketti (0/12)
+[  0.008] P2, A kilidini aldı
+[  0.008] C2, B kilidini bıraktı
+[  0.008] P2, 2000002 öğesini üretti ve A tamponuna ekledi (4/22)
+[  0.008] P2, A kilidini bıraktı
+[  0.009] C1, A kilidini aldı
+[  0.009] C1, 1000002 öğesini A tamponundan alıp tüketti (3/22)
+[  0.009] C1, A kilidini bıraktı
+[  0.011] P3, B kilidini aldı
+[  0.011] P3, 3000004 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.011] P3, B kilidini bıraktı
+[  0.011] P1, A kilidini aldı
+[  0.011] C3, B kilidini aldı
+[  0.011] C3, 3000004 öğesini B tamponundan alıp tüketti (0/12)
+[  0.011] P1, 1000004 öğesini üretti ve A tamponuna ekledi (4/22)
+[  0.011] C3, B kilidini bıraktı
+[  0.011] P1, A kilidini bıraktı
+[  0.012] P2, A kilidini aldı
+[  0.012] P2, 2000003 öğesini üretti ve A tamponuna ekledi (5/22)
+[  0.012] C1, A kilidini bekliyor
+[  0.012] P2, A kilidini bıraktı
+[  0.012] C1, A kilidini aldı
+[  0.012] C2, B tamponu boş olduğu için bekliyor
+[  0.012] C1, 1000003 öğesini A tamponundan alıp tüketti (4/22)
+[  0.012] C1, A kilidini bıraktı
+[  0.013] P1, A kilidini aldı
+[  0.013] P1, 1000005 öğesini üretti ve A tamponuna ekledi (5/22)
+[  0.013] P3, B kilidini aldı
+[  0.013] P3, 3000005 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.013] P1, A kilidini bıraktı
+[  0.013] P3, B kilidini bıraktı
+[  0.013] C3, A kilidini bekliyor
+[  0.013] C3, A kilidini aldı
+[  0.013] C2, B kilidini aldı
+[  0.013] C3, 3000005 öğesini üretti ve A tamponuna ekledi (6/22)
+[  0.013] C2, 3000005 öğesini B tamponundan alıp tüketti (0/12)
+[  0.013] C3, A kilidini bıraktı
+[  0.013] C2, B kilidini bıraktı
+[  0.013] C3, B tamponu boş olduğu için bekliyor
+[  0.016] P3, B kilidini aldı
+[  0.016] P3, 3000006 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.016] P3, B kilidini bıraktı
+[  0.016] C1, A kilidini aldı
+[  0.016] P2, A kilidini bekliyor
+[  0.016] C3, B kilidini aldı
+[  0.016] C3, 3000006 öğesini B tamponundan alıp tüketti (0/12)
+[  0.016] C3, B kilidini bıraktı
+[  0.016] C1, 3000003 öğesini A tamponundan alıp tüketti (5/22)
+[  0.016] C1, A kilidini bıraktı
+[  0.016] P1, A kilidini bekliyor
+[  0.016] P2, A kilidini aldı
+[  0.016] P2, 2000004 öğesini üretti ve A tamponuna ekledi (6/22)
+[  0.016] P2, A kilidini bıraktı
+[  0.016] P1, A kilidini aldı
+[  0.016] P1, 1000006 öğesini üretti ve A tamponuna ekledi (7/22)
+[  0.016] P1, A kilidini bıraktı
+[  0.017] C2, B tamponu boş olduğu için bekliyor
+[  0.019] C3, A kilidini aldı
+[  0.019] P1, A kilidini bekliyor
+[  0.019] C1, A kilidini bekliyor
+[  0.019] P3, B kilidini aldı
+[  0.019] C3, 3000007 öğesini üretti ve A tamponuna ekledi (8/22)
+[  0.019] P3, 3000007 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.019] C3, A kilidini bıraktı
+[  0.019] P3, B kilidini bıraktı
+[  0.019] C3, B tamponu boş olduğu için bekliyor
+[  0.019] P1, A kilidini aldı
+[  0.019] C2, B kilidini aldı
+[  0.019] P1, 1000007 öğesini üretti ve A tamponuna ekledi (9/22)
+[  0.019] C2, 3000007 öğesini B tamponundan alıp tüketti (0/12)
+[  0.019] P1, A kilidini bıraktı
+[  0.019] C2, B kilidini bıraktı
+[  0.019] C1, A kilidini aldı
+[  0.019] C1, 2000002 öğesini A tamponundan alıp tüketti (8/22)
+[  0.019] C1, A kilidini bıraktı
+[  0.020] P2, A kilidini aldı
+[  0.020] P2, 2000005 öğesini üretti ve A tamponuna ekledi (9/22)
+[  0.020] P2, A kilidini bıraktı
+[  0.022] P1, A kilidini aldı
+[  0.022] P1, 1000008 öğesini üretti ve A tamponuna ekledi (10/22)
+[  0.022] P3, B kilidini aldı
+[  0.022] P1, A kilidini bıraktı
+[  0.022] P3, 3000008 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.022] C1, A kilidini aldı
+[  0.022] P3, B kilidini bıraktı
+[  0.022] C1, 1000004 öğesini A tamponundan alıp tüketti (9/22)
+[  0.022] C1, A kilidini bıraktı
+[  0.022] C3, B kilidini aldı
+[  0.022] C3, 3000008 öğesini B tamponundan alıp tüketti (0/12)
+[  0.022] C3, B kilidini bıraktı
+[  0.024] C2, B tamponu boş olduğu için bekliyor
+[  0.024] C1, A kilidini aldı
+[  0.024] C3, A kilidini bekliyor
+[  0.024] C1, 2000003 öğesini A tamponundan alıp tüketti (8/22)
+[  0.024] C1, A kilidini bıraktı
+[  0.024] P1, A kilidini bekliyor
+[  0.024] P2, A kilidini bekliyor
+[  0.024] C3, A kilidini aldı
+[  0.024] C3, 3000009 öğesini üretti ve A tamponuna ekledi (9/22)
+[  0.024] C3, A kilidini bıraktı
+[  0.024] P3, B kilidini aldı
+[  0.024] C3, B tamponu boş olduğu için bekliyor
+[  0.024] P3, 3000009 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.024] P1, A kilidini aldı
+[  0.024] P3, B kilidini bıraktı
+[  0.024] P1, 1000009 öğesini üretti ve A tamponuna ekledi (10/22)
+[  0.024] P1, A kilidini bıraktı
+[  0.024] C2, B kilidini aldı
+[  0.024] P2, A kilidini aldı
+[  0.024] C2, 3000009 öğesini B tamponundan alıp tüketti (0/12)
+[  0.024] P2, 2000006 öğesini üretti ve A tamponuna ekledi (11/22)
+[  0.024] C2, B kilidini bıraktı
+[  0.024] P2, A kilidini bıraktı
+[  0.027] C1, A kilidini aldı
+[  0.027] C1, 1000005 öğesini A tamponundan alıp tüketti (10/22)
+[  0.027] C1, A kilidini bıraktı
+[  0.027] P3, B kilidini aldı
+[  0.027] P1, A kilidini aldı
+[  0.027] P3, 3000010 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.027] P3, B kilidini bıraktı
+[  0.027] P1, 1000010 öğesini üretti ve A tamponuna ekledi (11/22)
+[  0.027] C3, B kilidini aldı
+[  0.027] P1, A kilidini bıraktı
+[  0.027] C3, 3000010 öğesini B tamponundan alıp tüketti (0/12)
+[  0.027] C3, B kilidini bıraktı
+[  0.028] C2, B tamponu boş olduğu için bekliyor
+[  0.028] P2, A kilidini aldı
+[  0.028] P2, 2000007 öğesini üretti ve A tamponuna ekledi (12/22)
+[  0.028] P2, A kilidini bıraktı
+[  0.030] C1, A kilidini aldı
+[  0.030] P1, A kilidini bekliyor
+[  0.030] C1, 3000005 öğesini A tamponundan alıp tüketti (11/22)
+[  0.030] C3, A kilidini bekliyor
+[  0.030] P3, B kilidini aldı
+[  0.030] C1, A kilidini bıraktı
+[  0.030] P3, 3000011 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.030] P3, B kilidini bıraktı
+[  0.030] P1, A kilidini aldı
+[  0.031] P1, 1000011 öğesini üretti ve A tamponuna ekledi (12/22)
+[  0.031] P1, A kilidini bıraktı
+[  0.030] C2, B kilidini aldı
+[  0.031] C3, A kilidini aldı
+[  0.031] C2, 3000011 öğesini B tamponundan alıp tüketti (0/12)
+[  0.031] C3, 3000011 öğesini üretti ve A tamponuna ekledi (13/22)
+[  0.031] C2, B kilidini bıraktı
+[  0.031] C3, A kilidini bıraktı
+[  0.031] C3, B tamponu boş olduğu için bekliyor
+[  0.032] P2, A kilidini aldı
+[  0.032] P2, 2000008 öğesini üretti ve A tamponuna ekledi (14/22)
+[  0.032] P2, A kilidini bıraktı
+[  0.033] P3, B kilidini aldı
+[  0.033] P3, 3000012 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.033] P3, B kilidini bıraktı
+[  0.033] P1, A kilidini aldı
+[  0.033] P1, 1000012 öğesini üretti ve A tamponuna ekledi (15/22)
+[  0.033] C3, B kilidini aldı
+[  0.033] P1, A kilidini bıraktı
+[  0.033] C3, 3000012 öğesini B tamponundan alıp tüketti (0/12)
+[  0.033] C3, B kilidini bıraktı
+[  0.033] C1, A kilidini aldı
+[  0.033] C1, 2000004 öğesini A tamponundan alıp tüketti (14/22)
+[  0.033] C1, A kilidini bıraktı
+[  0.035] C2, B tamponu boş olduğu için bekliyor
+[  0.036] C1, A kilidini aldı
+[  0.036] C1, 1000006 öğesini A tamponundan alıp tüketti (13/22)
+[  0.036] C1, A kilidini bıraktı
+[  0.036] P1, A kilidini aldı
+[  0.036] C3, A kilidini bekliyor
+[  0.036] P1, 1000013 öğesini üretti ve A tamponuna ekledi (14/22)
+[  0.036] P1, A kilidini bıraktı
+[  0.036] P3, B kilidini aldı
+[  0.036] P3, 3000013 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.036] P3, B kilidini bıraktı
+[  0.036] C3, A kilidini aldı
+[  0.036] C2, B kilidini aldı
+[  0.036] C3, 3000013 öğesini üretti ve A tamponuna ekledi (15/22)
+[  0.036] C2, 3000013 öğesini B tamponundan alıp tüketti (0/12)
+[  0.036] C3, A kilidini bıraktı
+[  0.036] C2, B kilidini bıraktı
+[  0.036] C3, B tamponu boş olduğu için bekliyor
+[  0.036] P2, A kilidini bekliyor
+[  0.036] P2, A kilidini aldı
+[  0.036] P2, 2000009 öğesini üretti ve A tamponuna ekledi (16/22)
+[  0.036] P2, A kilidini bıraktı
+[  0.039] C1, A kilidini aldı
+[  0.039] P1, A kilidini bekliyor
+[  0.039] C1, 3000007 öğesini A tamponundan alıp tüketti (15/22)
+[  0.039] C1, A kilidini bıraktı
+[  0.039] P3, B kilidini aldı
+[  0.039] P3, 3000014 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.039] P1, A kilidini aldı
+[  0.039] P3, B kilidini bıraktı
+[  0.039] P1, 1000014 öğesini üretti ve A tamponuna ekledi (16/22)
+[  0.039] P1, A kilidini bıraktı
+[  0.039] C3, B kilidini aldı
+[  0.039] C3, 3000014 öğesini B tamponundan alıp tüketti (0/12)
+[  0.039] C3, B kilidini bıraktı
+[  0.040] P2, A kilidini aldı
+[  0.040] P2, 2000010 öğesini üretti ve A tamponuna ekledi (17/22)
+[  0.040] C2, B tamponu boş olduğu için bekliyor
+[  0.040] P2, A kilidini bıraktı
+[  0.042] P1, A kilidini aldı
+[  0.042] C3, A kilidini bekliyor
+[  0.042] P3, B kilidini aldı
+[  0.042] C1, A kilidini bekliyor
+[  0.042] P3, 3000015 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.042] P1, 1000015 öğesini üretti ve A tamponuna ekledi (18/22)
+[  0.042] P3, B kilidini bıraktı
+[  0.042] P1, A kilidini bıraktı
+[  0.042] C2, B kilidini aldı
+[  0.042] C3, A kilidini aldı
+[  0.042] C2, 3000015 öğesini B tamponundan alıp tüketti (0/12)
+[  0.042] C3, 3000015 öğesini üretti ve A tamponuna ekledi (19/22)
+[  0.042] C2, B kilidini bıraktı
+[  0.042] C3, A kilidini bıraktı
+[  0.042] C3, B tamponu boş olduğu için bekliyor
+[  0.042] C1, A kilidini aldı
+[  0.042] C1, 1000007 öğesini A tamponundan alıp tüketti (18/22)
+[  0.042] C1, A kilidini bıraktı
+[  0.044] P1, A kilidini aldı
+[  0.044] P3, B kilidini aldı
+[  0.044] P1, 1000016 öğesini üretti ve A tamponuna ekledi (19/22)
+[  0.044] P3, 3000016 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.044] C1, A kilidini bekliyor
+[  0.044] P3, B kilidini bıraktı
+[  0.044] P1, A kilidini bıraktı
+[  0.044] P2, A kilidini bekliyor
+[  0.044] C3, B kilidini aldı
+[  0.044] C1, A kilidini aldı
+[  0.044] C3, 3000016 öğesini B tamponundan alıp tüketti (0/12)
+[  0.044] C1, 2000005 öğesini A tamponundan alıp tüketti (18/22)
+[  0.044] C3, B kilidini bıraktı
+[  0.044] C1, A kilidini bıraktı
+[  0.044] P2, A kilidini aldı
+[  0.044] P2, 2000011 öğesini üretti ve A tamponuna ekledi (19/22)
+[  0.044] P2, A kilidini bıraktı
+[  0.045] C2, B tamponu boş olduğu için bekliyor
+[  0.047] C1, A kilidini aldı
+[  0.047] C3, A kilidini bekliyor
+[  0.047] P3, B kilidini aldı
+[  0.047] P3, 3000017 öğesini üretti ve B tamponuna ekledi (1/12)
+[  0.047] C1, 1000008 öğesini A tamponundan alıp tüketti (18/22)
+[  0.047] P1, A kilidini bekliyor
+[  0.047] P3, B kilidini bıraktı
+[  0.047] C1, A kilidini bıraktı
+[  0.048] C2, B kilidini aldı
+[  0.048] C3, A kilidini aldı
+[  0.048] C2, 3000017 öğesini B tamponundan alıp tüketti (0/12)
+[  0.048] C3, 3000017 öğesini üretti ve A tamponuna ekledi (19/22)
+[  0.048] C2, B kilidini bıraktı
+[  0.048] C3, A kilidini bıraktı
+[  0.048] C3, B tamponu boş olduğu için bekliyor
+[  0.048] P1, A kilidini aldı
+[  0.048] P1, 1000017 öğesini üretti ve A tamponuna ekledi (20/22)
+[  0.048] P1, A kilidini bıraktı
+
+... (94196 satır çıkarıldı) ...
+
+===== ÖZET (20.0 sn) =====
+P1   eklediği:   2363  aldığı:      0  bekleme:   2352 kez, kilit    0.00 sn, tampon   13.34 sn
+P2   eklediği:   2349  aldığı:      0  bekleme:   2341 kez, kilit    0.00 sn, tampon   11.06 sn
+P3   eklediği:   7045  aldığı:      0  bekleme:     18 kez, kilit    0.01 sn, tampon    0.00 sn
+C1   eklediği:      0  aldığı:   7032  bekleme:      6 kez, kilit    0.00 sn, tampon    0.00 sn
+C2   eklediği:      0  aldığı:   4701  bekleme:   2213 kez, kilit    0.00 sn, tampon    2.17 sn
+C3   eklediği:   2342  aldığı:   2343  bekleme:   3040 kez, kilit    0.00 sn, tampon   13.31 sn
+Tampon A: olması gereken 22, kalan 22 öğe; kilit çekişmesi %0.2
+Tampon B: olması gereken 1, kalan 1 öğe; kilit çekişmesi %0.3
+Üretim            : 586.7 öğe/sn
+Verim             : 585.5 öğe/sn (sistemden çıkan)
+Ortalama bekleme  : 1.42 ms (ekleme/alma başına)
+Toplam bloke süre : 39.9 sn (kilit 0.0, tampon 39.9), 9970 bekleme
+Bloke oranı       : %33.2
+CPU kullanımı     : %8.5
+Kilitlenme        : 0 (dakikada 0.0)
+Öğe sayısı        : tutarlı

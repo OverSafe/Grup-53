@@ -1,0 +1,25 @@
+configs/deney5.conf: 2 tampon, 12 iş parçacığı, 60 sn
+
+===== ÖZET (60.0 sn) =====
+P1   eklediği:    595  aldığı:      0  bekleme:     67 kez, kilit    0.00 sn, tampon    0.00 sn
+P2   eklediği:    595  aldığı:      0  bekleme:     57 kez, kilit    0.00 sn, tampon    0.00 sn
+C1   eklediği:   1102  aldığı:   1102  bekleme:   1389 kez, kilit    0.01 sn, tampon   48.15 sn
+C2   eklediği:   1104  aldığı:   1104  bekleme:   1373 kez, kilit    0.01 sn, tampon   48.11 sn
+C3   eklediği:    366  aldığı:    366  bekleme:    436 kez, kilit    0.00 sn, tampon   56.08 sn
+C4   eklediği:    379  aldığı:    379  bekleme:    465 kez, kilit    0.00 sn, tampon   55.94 sn
+C5   eklediği:    345  aldığı:    345  bekleme:    422 kez, kilit    0.01 sn, tampon   56.31 sn
+C6   eklediği:    385  aldığı:    385  bekleme:    463 kez, kilit    0.00 sn, tampon   55.87 sn
+C7   eklediği:    367  aldığı:    367  bekleme:    457 kez, kilit    0.00 sn, tampon   56.05 sn
+C8   eklediği:    364  aldığı:    364  bekleme:    432 kez, kilit    0.01 sn, tampon   56.07 sn
+C9   eklediği:      0  aldığı:    591  bekleme:    657 kez, kilit    0.00 sn, tampon   53.69 sn
+C10  eklediği:      0  aldığı:    599  bekleme:    671 kez, kilit    0.00 sn, tampon   53.54 sn
+Tampon A: olması gereken 0, kalan 0 öğe; kilit çekişmesi %12.1
+Tampon B: olması gereken 0, kalan 0 öğe; kilit çekişmesi %10.3
+Üretim            : 19.8 öğe/sn
+Verim             : 19.8 öğe/sn (sistemden çıkan)
+Ortalama bekleme  : 48.18 ms (ekleme/alma başına)
+Toplam bloke süre : 539.9 sn (kilit 0.1, tampon 539.8), 6889 bekleme
+Bloke oranı       : %74.9
+CPU kullanımı     : %1.0
+Kilitlenme        : 0 (dakikada 0.0)
+Öğe sayısı        : tutarlı

@@ -1,0 +1,27 @@
+configs/deney4.conf: 1 tampon, 14 iş parçacığı, 60 sn
+[ 42.704] UYARI: C4 uzun süredir bloke, A tamponunda veri bekliyor
+
+===== ÖZET (60.0 sn) =====
+P1   eklediği:   1182  aldığı:      0  bekleme:    239 kez, kilit    0.01 sn, tampon    0.00 sn
+P2   eklediği:   1182  aldığı:      0  bekleme:     94 kez, kilit    0.01 sn, tampon    0.00 sn
+P3   eklediği:   1182  aldığı:      0  bekleme:    169 kez, kilit    0.01 sn, tampon    0.00 sn
+P4   eklediği:   1182  aldığı:      0  bekleme:    184 kez, kilit    0.01 sn, tampon    0.00 sn
+C1   eklediği:      0  aldığı:    524  bekleme:    643 kez, kilit    0.01 sn, tampon   54.39 sn
+C2   eklediği:      0  aldığı:    474  bekleme:    593 kez, kilit    0.01 sn, tampon   54.93 sn
+C3   eklediği:      0  aldığı:    497  bekleme:    612 kez, kilit    0.01 sn, tampon   54.71 sn
+C4   eklediği:      0  aldığı:    457  bekleme:    556 kez, kilit    0.01 sn, tampon   55.12 sn
+C5   eklediği:      0  aldığı:    499  bekleme:    616 kez, kilit    0.01 sn, tampon   54.66 sn
+C6   eklediği:      0  aldığı:    432  bekleme:    533 kez, kilit    0.01 sn, tampon   55.40 sn
+C7   eklediği:      0  aldığı:    493  bekleme:    606 kez, kilit    0.01 sn, tampon   54.73 sn
+C8   eklediği:      0  aldığı:    448  bekleme:    568 kez, kilit    0.01 sn, tampon   55.22 sn
+C9   eklediği:      0  aldığı:    468  bekleme:    567 kez, kilit    0.00 sn, tampon   55.01 sn
+C10  eklediği:      0  aldığı:    436  bekleme:    539 kez, kilit    0.01 sn, tampon   55.35 sn
+Tampon A: olması gereken 0, kalan 0 öğe; kilit çekişmesi %18.8
+Üretim            : 78.8 öğe/sn
+Verim             : 78.8 öğe/sn (sistemden çıkan)
+Ortalama bekleme  : 58.12 ms (ekleme/alma başına)
+Toplam bloke süre : 549.6 sn (kilit 0.1, tampon 549.5), 6519 bekleme
+Bloke oranı       : %65.4
+CPU kullanımı     : %0.8
+Kilitlenme        : 0 (dakikada 0.0)
+Öğe sayısı        : tutarlı
